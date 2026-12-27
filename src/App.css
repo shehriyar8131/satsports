@@ -1,0 +1,18 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.body-wrap {
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+}
+
+/* Hide sidebar on small screens */
+@media (max-width: 767px) {
+  .body-wrap { flex-direction: column; }
+  .sidebar    { display: none; }
+}

@@ -26,14 +26,20 @@
    CSS VARIABLES
 ════════════════════════════════ */
 :root {
-  --gold:        #f5c518;
-  --gold-2:      #ffd84d;
-  --gold-dim:    rgba(245, 197, 24, 0.15);
-  --gold-glow:   rgba(245, 197, 24, 0.08);
-  --black:       #080808;
-  --dark:        #0f0f0f;
-  --dark-2:      #141414;
-  --white:       #ffffff;
+  --gold:       #f5c518;
+  --gold-2:     #ffd84d;
+  --gold-dark:  #c9960a;
+  --black:      #1a1a1a;
+  --dark:       #222222;
+  --bg:         #f0ead6;
+  --bg-2:       #e8e0c8;
+  --sidebar-bg: #ffffff;
+  --white:      #ffffff;
+  --text:       #333333;
+  --text-muted: #888888;
+  --border:     #ddd5b8;
+  --navbar-bg:  #1a1a1a;
+  --tabbar-bg:  #111827;
 }
 
 /* ════════════════════════════════
@@ -51,7 +57,10 @@ html, body, #root {
 
 body {
   font-family: 'Poppins', 'Segoe UI', system-ui, sans-serif;
-  background: var(--black);
-  color: var(--white);
+  background: var(--bg);
+  color: var(--text);
   overflow-x: hidden;
 }
+
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; }
