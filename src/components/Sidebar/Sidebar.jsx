@@ -21,37 +21,37 @@ function Sidebar() {
   return (
     <aside className="sidebar">
       {/* Casino / Sports toggle */}
-      <div className="mode-toggle">
+      <div className="mode-row">
         <button
           className={`mode-btn ${mode === 'Casino' ? 'active' : ''}`}
           onClick={() => setMode('Casino')}
         >
-          <span className="mode-icon">🎰</span> Casino
+          🎰 Casino
         </button>
         <button
-          className={`mode-btn ${mode === 'Sports' ? 'active' : ''}`}
+          className={`mode-btn sports ${mode === 'Sports' ? 'active' : ''}`}
           onClick={() => setMode('Sports')}
         >
-          <span className="mode-icon">🏆</span> Sports
+          🏆 Sports
         </button>
       </div>
 
       {/* Search */}
-      <div className="sidebar-search">
-        <span className="search-icon">🔍</span>
-        <input type="text" placeholder="Search Market..." className="search-input" />
+      <div className="sb-search">
+        <span>🔍</span>
+        <input type="text" placeholder="Search Market..." />
       </div>
 
-      {/* Sport links */}
-      <nav className="sport-nav">
+      {/* Links */}
+      <nav className="sb-nav">
         {SPORTS.map(s => (
           <button
             key={s.label}
-            className={`sport-link ${active === s.label ? 'active' : ''}`}
+            className={`sb-link ${active === s.label ? 'active' : ''}`}
             onClick={() => setActive(s.label)}
           >
-            <span className="sport-icon">{s.icon}</span>
-            <span className="sport-label">{s.label}</span>
+            <span className="sb-icon">{s.icon}</span>
+            <span>{s.label}</span>
           </button>
         ))}
       </nav>

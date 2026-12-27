@@ -1,18 +1,15 @@
 import './Ticker.css'
 
 function Ticker() {
+  const text = Array(6).fill('❯❯❯❯❯❯❯❯  WELCOME TO MYPLAY247  ❮❮❮❮❮❮❮❮').join('          ')
+
   return (
     <div className="ticker-wrap">
-      <div className="ticker-arrows left">❮❮❮❮❮❮❮❮</div>
+      <div className="ticker-left-arr">❮❮❮❮❮❮❮❮</div>
       <div className="ticker-track">
-        <span className="ticker-text">
-          ★ WELCOME TO MYPLAY247 ★ &nbsp;&nbsp;&nbsp; ★ POWERED BY BETFAIR ★ &nbsp;&nbsp;&nbsp;
-          ★ 500+ MARKETS AVAILABLE ★ &nbsp;&nbsp;&nbsp; ★ LIVE BETTING 24/7 ★ &nbsp;&nbsp;&nbsp;
-          ★ WELCOME TO MYPLAY247 ★ &nbsp;&nbsp;&nbsp; ★ POWERED BY BETFAIR ★ &nbsp;&nbsp;&nbsp;
-          ★ 500+ MARKETS AVAILABLE ★ &nbsp;&nbsp;&nbsp; ★ LIVE BETTING 24/7 ★ &nbsp;&nbsp;&nbsp;
-        </span>
+        <span className="ticker-content">{text}</span>
       </div>
-      <div className="ticker-arrows right">❯❯❯❯❯❯❯❯</div>
+      <div className="ticker-right-arr">❯❯❯❯❯❯❯❯</div>
     </div>
   )
 }

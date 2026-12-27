@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { Navbar as BSNavbar, Nav, Container, Button } from 'react-bootstrap'
 import logo from '../../assets/images/logo.jpeg'
 import './Navbar.css'
@@ -11,8 +10,8 @@ const NAV_LINKS = [
 function Navbar() {
   return (
     <BSNavbar expand="lg" className="site-navbar" sticky="top">
-      <Container fluid className="px-3 px-lg-4">
-        <BSNavbar.Brand href="#" className="d-flex align-items-center me-3">
+      <Container fluid className="px-2 px-lg-3">
+        <BSNavbar.Brand href="#" className="d-flex align-items-center me-2">
           <img src={logo} alt="Myplay247" className="nav-logo" />
         </BSNavbar.Brand>
 

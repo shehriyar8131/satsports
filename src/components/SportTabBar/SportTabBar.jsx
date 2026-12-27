@@ -2,12 +2,12 @@ import { useState } from 'react'
 import './SportTabBar.css'
 
 const TABS = [
-  { label: 'In Play',          icon: '▶' },
-  { label: 'Cricket',          icon: '🏏' },
-  { label: 'Soccer',           icon: '⚽' },
-  { label: 'Tennis',           icon: '🎾' },
-  { label: 'Horse Racing',     icon: '🏇' },
-  { label: 'Greyhound Racing', icon: '🐕' },
+  { label: 'In Play',          emoji: '▶',  color: '#e53e3e' },
+  { label: 'Cricket',          emoji: '🏏', color: '#38a169' },
+  { label: 'Soccer',           emoji: '⚽', color: '#3182ce' },
+  { label: 'Tennis',           emoji: '🎾', color: '#d69e2e' },
+  { label: 'Horse Racing',     emoji: '🏇', color: '#805ad5' },
+  { label: 'Greyhound Racing', emoji: '🐕', color: '#718096' },
 ]
 
 function SportTabBar() {
@@ -15,15 +15,17 @@ function SportTabBar() {
 
   return (
     <div className="sport-tabbar">
-      <div className="tabs-scroll">
+      <div className="tabs-inner">
         {TABS.map(t => (
           <button
             key={t.label}
-            className={`sport-tab ${active === t.label ? 'active' : ''}`}
+            className={`stab ${active === t.label ? 'active' : ''}`}
             onClick={() => setActive(t.label)}
           >
-            <span className="tab-icon">{t.icon}</span>
-            <span>{t.label}</span>
+            <span className="stab-icon" style={{ background: active === t.label ? t.color : 'rgba(255,255,255,0.1)' }}>
+              {t.emoji}
+            </span>
+            <span className="stab-label">{t.label}</span>
           </button>
         ))}
       </div>
