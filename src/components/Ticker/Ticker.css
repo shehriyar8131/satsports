@@ -1,38 +1,41 @@
+/* Exact: very dark navy, gold text, arrow decorations */
 .ticker-wrap {
-  background: #0f172a;
+  background: #0d1117;
   display: flex;
   align-items: center;
-  height: 30px;
+  height: 28px;
   overflow: hidden;
-  border-bottom: 1px solid rgba(245,197,24,0.1);
+  border-bottom: 1px solid rgba(245,197,24,0.08);
+  flex-shrink: 0;
 }
 
-.ticker-left-arr,
-.ticker-right-arr {
+.ticker-arr {
   flex-shrink: 0;
-  font-size: 0.6rem;
-  color: rgba(245,197,24,0.45);
-  padding: 0 8px;
-  letter-spacing: -1px;
+  font-size: 0.58rem;
+  color: rgba(245,197,24,0.4);
+  padding: 0 6px;
+  letter-spacing: -1.5px;
   white-space: nowrap;
+  user-select: none;
 }
 
 .ticker-track {
   flex: 1;
   overflow: hidden;
+  position: relative;
 }
 
 .ticker-content {
   display: inline-block;
   white-space: nowrap;
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 2px;
+  letter-spacing: 2.5px;
   color: var(--gold);
-  animation: tickerMove 30s linear infinite;
+  animation: tickerMove 28s linear infinite;
 }
 
 @keyframes tickerMove {
-  from { transform: translateX(100vw); }
+  from { transform: translateX(60vw); }
   to   { transform: translateX(-100%); }
 }

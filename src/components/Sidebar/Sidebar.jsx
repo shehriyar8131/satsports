@@ -23,22 +23,24 @@ function Sidebar() {
       {/* Casino / Sports toggle */}
       <div className="mode-row">
         <button
-          className={`mode-btn ${mode === 'Casino' ? 'active' : ''}`}
+          className={`mode-btn ${mode === 'Casino' ? 'active-casino' : ''}`}
           onClick={() => setMode('Casino')}
         >
-          🎰 Casino
+          <span className="m-icon">🎰</span>
+          Casino
         </button>
         <button
-          className={`mode-btn sports ${mode === 'Sports' ? 'active' : ''}`}
+          className={`mode-btn ${mode === 'Sports' ? 'active-sports' : ''}`}
           onClick={() => setMode('Sports')}
         >
-          🏆 Sports
+          <span className="m-icon">🏆</span>
+          Sports
         </button>
       </div>
 
       {/* Search */}
       <div className="sb-search">
-        <span>🔍</span>
+        <span className="sb-search-icon">🔍</span>
         <input type="text" placeholder="Search Market..." />
       </div>
 

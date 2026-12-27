@@ -1,15 +1,15 @@
 import './Ticker.css'
 
 function Ticker() {
-  const text = Array(6).fill('❯❯❯❯❯❯❯❯  WELCOME TO MYPLAY247  ❮❮❮❮❮❮❮❮').join('          ')
-
   return (
     <div className="ticker-wrap">
-      <div className="ticker-left-arr">❮❮❮❮❮❮❮❮</div>
+      <span className="ticker-arr">❮❮❮❮❮❮❮❮</span>
       <div className="ticker-track">
-        <span className="ticker-content">{text}</span>
+        <span className="ticker-content">
+          WELCOME TO MYPLAY247 &nbsp;&nbsp;&nbsp;❯❯❯&nbsp;&nbsp;&nbsp; WELCOME TO MYPLAY247 &nbsp;&nbsp;&nbsp;❯❯❯&nbsp;&nbsp;&nbsp; WELCOME TO MYPLAY247 &nbsp;&nbsp;&nbsp;❯❯❯&nbsp;&nbsp;&nbsp; WELCOME TO MYPLAY247
+        </span>
       </div>
-      <div className="ticker-right-arr">❯❯❯❯❯❯❯❯</div>
+      <span className="ticker-arr">❯❯❯❯❯❯❯❯</span>
     </div>
   )
 }

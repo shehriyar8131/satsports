@@ -1,43 +1,52 @@
+/* Exact: white sidebar, 170px wide */
 .sidebar {
-  width: 172px;
-  min-width: 172px;
-  background: #fff;
-  border-right: 1px solid #e2d9c0;
+  width: 170px;
+  min-width: 170px;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-right: 1px solid #ddd5b0;
   min-height: calc(100vh - 100px);
   display: flex;
   flex-direction: column;
   overflow-y: auto;
-  flex-shrink: 0;
 }
 
-/* Casino / Sports */
+/* Casino / Sports toggle row */
 .mode-row {
   display: flex;
-  border-bottom: 2px solid #e2d9c0;
+  border-bottom: 2px solid #e5dcc0;
 }
+
 .mode-btn {
   flex: 1;
-  padding: 10px 4px;
-  background: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 8px 4px;
+  background: #fff;
   border: none;
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   font-weight: 600;
   color: #888;
   cursor: pointer;
-  border-bottom: 3px solid transparent;
+  transition: background 0.15s, color 0.15s;
+  border-bottom: 2px solid transparent;
   margin-bottom: -2px;
-  transition: color 0.2s;
 }
-.mode-btn.active {
-  color: #c9960a;
-  border-bottom-color: var(--gold);
-  background: rgba(245,197,24,0.05);
+.mode-btn .m-icon { font-size: 1.3rem; }
+.mode-btn:hover { background: #fdf6e3; color: #666; }
+.mode-btn.active-casino {
+  color: #333;
+  border-bottom-color: #ccc;
+  background: #f9f9f9;
 }
-.mode-btn.sports.active {
+.mode-btn.active-sports {
   background: var(--gold);
   color: #000;
-  border-bottom-color: var(--gold);
-  border-radius: 0;
+  font-weight: 700;
+  border-bottom-color: var(--gold-dark);
 }
 
 /* Search */
@@ -47,39 +56,34 @@
   gap: 6px;
   padding: 7px 10px;
   background: #f8f4ea;
-  border-bottom: 1px solid #e2d9c0;
-  font-size: 0.75rem;
-  color: #aaa;
+  border-bottom: 1px solid #e5dcc0;
 }
+.sb-search-icon { font-size: 0.75rem; color: #aaa; }
 .sb-search input {
   flex: 1;
   border: none;
   background: none;
   outline: none;
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   font-family: inherit;
   color: #333;
 }
 .sb-search input::placeholder { color: #bbb; }
 
-/* Nav */
-.sb-nav {
-  display: flex;
-  flex-direction: column;
-}
+/* Sport links */
+.sb-nav { display: flex; flex-direction: column; }
 
 .sb-link {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 9px 10px;
+  gap: 7px;
+  padding: 8px 10px;
   background: none;
   border: none;
   border-bottom: 1px solid rgba(0,0,0,0.04);
-  font-size: 0.72rem;
+  font-size: 0.71rem;
   font-weight: 500;
   color: #333;
-  cursor: pointer;
   text-align: left;
   transition: background 0.15s;
 }
@@ -89,8 +93,9 @@
   color: #c9960a;
   font-weight: 700;
   border-left: 3px solid var(--gold);
+  padding-left: 7px;
 }
-.sb-icon { font-size: 0.9rem; flex-shrink: 0; }
+.sb-icon { font-size: 0.88rem; flex-shrink: 0; }
 
 @media (max-width: 767px) {
   .sidebar { display: none; }

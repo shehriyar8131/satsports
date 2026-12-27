@@ -22,45 +22,23 @@
   font-weight: 900; font-style: normal; font-display: swap;
 }
 
-/* ════════════════════════════════
-   CSS VARIABLES
-════════════════════════════════ */
 :root {
-  --gold:       #f5c518;
-  --gold-2:     #ffd84d;
-  --gold-dark:  #c9960a;
-  --black:      #1a1a1a;
-  --dark:       #222222;
-  --bg:         #f0ead6;
-  --bg-2:       #e8e0c8;
-  --sidebar-bg: #ffffff;
-  --white:      #ffffff;
-  --text:       #333333;
-  --text-muted: #888888;
-  --border:     #ddd5b8;
-  --navbar-bg:  #1a1a1a;
-  --tabbar-bg:  #111827;
+  --gold:      #f5c518;
+  --gold-2:    #ffd84d;
+  --gold-dark: #c9960a;
+  --bg:        #f0e6c8;
 }
 
-/* ════════════════════════════════
-   RESET / BASE
-════════════════════════════════ */
-*, *::before, *::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-html, body, #root {
-  min-height: 100%;
-}
+html, body, #root { min-height: 100%; }
 
 body {
   font-family: 'Poppins', 'Segoe UI', system-ui, sans-serif;
   background: var(--bg);
-  color: var(--text);
+  color: #222;
   overflow-x: hidden;
 }
 
 a { text-decoration: none; color: inherit; }
-button { font-family: inherit; }
+button { font-family: inherit; cursor: pointer; }
