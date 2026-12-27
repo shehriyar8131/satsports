@@ -1,0 +1,42 @@
+.banner-wrap {
+  width: 100%;
+  background: #000;
+  line-height: 0;
+}
+
+.banner-carousel {
+  width: 100%;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Gold-tinted controls */
+.banner-carousel .carousel-control-prev-icon,
+.banner-carousel .carousel-control-next-icon {
+  filter: invert(0) brightness(2) sepia(1) hue-rotate(5deg) saturate(5);
+}
+
+/* Gold indicators */
+.banner-carousel .carousel-indicators [data-bs-target] {
+  background-color: var(--gold);
+  opacity: 0.5;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+}
+.banner-carousel .carousel-indicators .active {
+  opacity: 1;
+  width: 24px;
+  border-radius: 4px;
+}
+
+@media (max-width: 576px) {
+  .banner-img { max-height: 160px; }
+}
